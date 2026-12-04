@@ -2080,3 +2080,4 @@
 [2026-12-03 20:42:39] Make it work, make it right, make it fast. - Kent Beck
 [2026-12-04 01:01:44] Code never lies, comments sometimes do. - Ron Jeffries
 [2026-12-04 01:34:35] It's not a bug – it's an undocumented feature. - Anonymous
+[2026-12-04 04:36:47] The best error message is the one that never shows up. - Thomas Fuchs
