@@ -2115,3 +2115,4 @@
 [2026-12-11 10:35:33] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
 [2026-12-11 14:57:38] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2026-12-11 19:53:55] First, solve the problem. Then, write the code. - John Johnson
+[2026-12-12 11:55:25] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
