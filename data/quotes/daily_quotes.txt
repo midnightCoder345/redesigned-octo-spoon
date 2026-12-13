@@ -2124,3 +2124,4 @@
 [2026-12-13 04:19:30] Good code is its own best documentation. - Steve McConnell
 [2026-12-13 06:32:45] The best way to predict the future is to implement it. - Alan Kay
 [2026-12-13 09:43:37] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
+[2026-12-13 13:58:23] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
