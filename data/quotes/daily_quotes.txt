@@ -2149,3 +2149,4 @@
 [2026-12-16 23:10:19] Code is like humor. When you have to explain it, it's bad. - Cory House
 [2026-12-17 00:01:12] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2026-12-17 05:45:33] Code never lies, comments sometimes do. - Ron Jeffries
+[2026-12-17 10:12:08] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
