@@ -2153,3 +2153,4 @@
 [2026-12-17 13:08:06] Code is like humor. When you have to explain it, it's bad. - Cory House
 [2026-12-17 15:22:23] Code is like humor. When you have to explain it, it's bad. - Cory House
 [2026-12-17 16:45:14] The best error message is the one that never shows up. - Thomas Fuchs
+[2026-12-17 19:18:55] It's not a bug – it's an undocumented feature. - Anonymous
